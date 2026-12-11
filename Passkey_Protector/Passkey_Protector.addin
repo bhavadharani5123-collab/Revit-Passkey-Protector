@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>Passkey_Protector</Name>
+        <Assembly>Passkey_Protector\Passkey_Protector.dll</Assembly>
+        <AddInId>9DE8061A-8B88-4E90-9C6E-24B0B7E6E313</AddInId>
+        <FullClassName>Passkey_Protector.Application</FullClassName>
+        <VendorId>Development</VendorId>
+        <VendorDescription>Passkey Protector</VendorDescription>
+        <VendorEmail>admin@jseeng.in</VendorEmail>
+    </AddIn>
+</RevitAddIns>
